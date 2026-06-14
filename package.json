@@ -1,0 +1,13 @@
+{
+  "name": "@unsonet/ngx-validators",
+  "version": "0.1.0",
+  "dependencies": {
+    "@unsonet/js-utils": "workspace:*"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=19.0.0 <22.0.0",
+    "@angular/core": ">=19.0.0 <22.0.0",
+    "@angular/platform-browser": ">=19.0.0 <22.0.0"
+  },
+  "sideEffects": false
+}
